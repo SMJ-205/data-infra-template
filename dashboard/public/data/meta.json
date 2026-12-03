@@ -1,6 +1,6 @@
 {
-  "data_through": "2026-12-01",
-  "generated_at_utc": "2026-12-02T14:44:48+00:00",
+  "data_through": "2026-12-03",
+  "generated_at_utc": "2026-12-03T19:11:12+00:00",
   "rows": {
     "category_daily": 6720,
     "channel_daily": 5822,
@@ -12,7 +12,7 @@
     "orders_hourly": 1267,
     "pnl_daily": 1350,
     "pnl_monthly": 54,
-    "waste": 2866
+    "waste": 2900
   },
-  "total_size_kb": 7317.6
+  "total_size_kb": 7326.3
 }
