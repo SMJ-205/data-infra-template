@@ -1,18 +1,18 @@
 {
-  "data_through": "2026-12-12",
-  "generated_at_utc": "2026-12-13T07:10:11+00:00",
+  "data_through": "2026-12-13",
+  "generated_at_utc": "2026-12-14T07:18:01+00:00",
   "rows": {
     "category_daily": 6720,
     "channel_daily": 5822,
     "inventory_position": 1350,
     "inventory_status": 72,
-    "inventory_variance": 4716,
+    "inventory_variance": 4788,
     "kpi_status": 324,
     "menu_engineering": 846,
     "orders_hourly": 1267,
     "pnl_daily": 1350,
     "pnl_monthly": 54,
-    "waste": 3015
+    "waste": 3028
   },
-  "total_size_kb": 7358.2
+  "total_size_kb": 7378.0
 }
